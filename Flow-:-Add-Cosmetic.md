@@ -1,3 +1,5 @@
+![](https://github.com/kukkikkpl/SOA2019_Group10/blob/master/Flow/AddSub/Flow_add.jpg)
+
 1.เลือกที่ Tab Inventory
 ![](https://github.com/kukkikkpl/SOA2019_Group10/blob/master/Flow/AddSub/Add01.PNG)
 2.กดปุ่ม Add Cosmetic 
