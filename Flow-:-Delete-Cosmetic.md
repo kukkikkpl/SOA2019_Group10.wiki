@@ -1,3 +1,4 @@
+![](https://github.com/kukkikkpl/SOA2019_Group10/blob/master/Flow/AddSub/Flow_delete.jpg)
 1.เลือกที่ Tab Inventory 
 ![](https://github.com/kukkikkpl/SOA2019_Group10/blob/master/Flow/AddSub/Add01.PNG)
 2.เลือกเครื่องสำอางที่ต้องการลบ
