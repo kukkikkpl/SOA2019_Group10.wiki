@@ -1,3 +1,5 @@
+![](https://github.com/kukkikkpl/SOA2019_Group10/blob/master/Flow/Wishlist/deleteWishFlow.png)
+
 1. กดที่รายการ Wish list 
 ![](https://github.com/kukkikkpl/SOA2019_Group10/blob/master/Flow/Wishlist/Add01.PNG)
 
