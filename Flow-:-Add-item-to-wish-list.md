@@ -1,4 +1,4 @@
-![](https://github.com/kukkikkpl/SOA2019_Group10/blob/master/Flow/Wishlist/addWishFlow.PNG)
+![](https://github.com/kukkikkpl/SOA2019_Group10/blob/master/Flow/Wishlist/addWishFlow.png)
 
 1. กดที่รายการ Wish list
 ![](https://github.com/kukkikkpl/SOA2019_Group10/blob/master/Flow/Wishlist/Add01.PNG)
