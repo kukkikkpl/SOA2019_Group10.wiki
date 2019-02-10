@@ -1,4 +1,4 @@
-## แผนภาพการทำงานในการลบรายการ wish list 
+# แผนภาพการทำงานในการลบรายการ wish list 
 ![](https://github.com/kukkikkpl/SOA2019_Group10/blob/master/Flow/Wishlist/deleteWishFlow.jpg)
 
 ## ขั้นตอนการทำงาน
