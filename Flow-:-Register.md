@@ -1,5 +1,39 @@
+![](https://github.com/kukkikkpl/SOA2019_Group10/blob/master/Flow/Risgister/FLOW-Register.png)
 
-![](https://github.com/kukkikkpl/SOA2019_Group10/blob/master/Flow/Risgister/FlowRegister.PNG)
+**Detailed Actions**
+
+***
+* Action go to app
+
+| Event         | Endpoint      | Service  |
+| ------------- |-------------| -------------|
+| get all cosmetics      | GET /cosmetics | cosmetic |
+| get category      | GET /category | category |
+
+***
+* Action click "register"
+
+| Event         | Endpoint      | Service  |
+| ------------- |-------------| -------------|
+| show form      | - | - |
+
+
+***
+* Action click "register" button
+
+| Event         | Endpoint      | Service  |
+| ------------- |-------------| -------------|
+|save user |POST /user |user |
+| show form      | - | - |
+
+
+***
+* Action click "login" button
+
+| Event         | Endpoint      | Service  |
+| ------------- |-------------| -------------|
+| get user information      | GET /user | user |
+
 1. กดที่ปุ่ม Register
 ![Register01](https://github.com/kukkikkpl/SOA2019_Group10/blob/master/Flow/Risgister/01.PNG)
 2. กรอกข้อมูลให้ควบถ้วน
