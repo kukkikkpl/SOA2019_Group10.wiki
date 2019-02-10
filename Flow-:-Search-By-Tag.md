@@ -1,21 +1,5 @@
-![](https://github.com/kukkikkpl/SOA2019_Group10/blob/master/Flow/Statements/FLOW-View%20statement.png)
-**Detailed Actions**
+![](https://github.com/kukkikkpl/SOA2019_Group10/blob/master/Flow/Statements/FLOW-Search.png)
 
-***
-* Action go to app
-
-| Event      | Endpoint        | Service  |
-| ------------- | ------------- |-----|
-| Get cosmetic    | GET/cosmetics | cosmetics  |
-| Get user     | GET/user | user   |
-| Get category | GET/category | category |
-
-***
-* Action click Statement
-
-| Event      | Endpoint        | Service  |
-| ------------- | ------------- |-----|
-| Get user Statement | GET/statement | statement |
 
 
 
