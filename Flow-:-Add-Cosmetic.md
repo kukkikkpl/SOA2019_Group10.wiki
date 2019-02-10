@@ -1,11 +1,43 @@
 
 ![](https://github.com/kukkikkpl/SOA2019_Group10/blob/master/Flow/AddSub/FLOW-Add%20cosmetic.png)
-* Detailed Actions
+**Detailed Actions**
+
+***
+* Action go to app
+
 | Event         | Endpoint      | Service  |
 | ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| get all cosmetics      | GET/cosmetics | cosmetic |
+| get user information      | GET/user | user |
+| get category      | GET/category | category |
+
+***
+* Action click inventory
+
+| Event         | Endpoint      | Service  |
+| ------------- |:-------------:| -----:|
+| get user cosmetics      | GET/user/cosmetic | cosmetic |
+| get category      | GET/category | category |
+
+
+***
+* Action click add cosmetic
+
+| Event         | Endpoint      | Service  |
+| ------------- |:-------------:| -----:|
+|- |- |- |
+
+
+***
+* Action click add
+
+| Event         | Endpoint      | Service  |
+| ------------- |:-------------:| -----:|
+| save use cosmetic      | POST/user/cosmetic | cosmetic |
+
+
+***
+
 
 1.เลือกที่ Tab Inventory
 ![](https://github.com/kukkikkpl/SOA2019_Group10/blob/master/Flow/AddSub/Add01.PNG)
