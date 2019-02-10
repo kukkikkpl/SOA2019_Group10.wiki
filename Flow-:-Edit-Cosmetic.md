@@ -1,4 +1,42 @@
-![](https://github.com/kukkikkpl/SOA2019_Group10/blob/master/Flow/AddSub/Flow_edit.jpg)
+![](https://github.com/kukkikkpl/SOA2019_Group10/blob/master/Flow/AddSub/FLOW-Edit%20cosmetic.png)
+
+**Detailed Actions**
+
+***
+* Action go to app
+
+| Event         | Endpoint      | Service  |
+| ------------- |-------------| -------------|
+| get all cosmetics      | GET /cosmetics | cosmetic |
+| get user information      | GET /user | user |
+| get category      | GET /category | category |
+
+***
+* Action click "inventory"
+
+| Event         | Endpoint      | Service  |
+| ------------- |-------------| -------------|
+| get user cosmetic      | GET /user/cosmetic | user |
+| get category      | GET /category | category |
+
+
+***
+* Action click cosmetic image
+
+| Event         | Endpoint      | Service  |
+| ------------- |-------------| -------------|
+|show cosmetic information |GET /user/cosmetic |user |
+
+
+***
+* Action click "edit" button
+
+| Event         | Endpoint      | Service  |
+| ------------- |-------------| -------------|
+| update selected cosmetic      | PUT /user/cosmetic | user |
+
+
+***
 1.เลือกที่ Tab Inventory 
 ![](https://github.com/kukkikkpl/SOA2019_Group10/blob/master/Flow/AddSub/Add01.PNG)
 2.เลือกเครื่องสำอางที่ต้องแก้ใขข้อมูล
