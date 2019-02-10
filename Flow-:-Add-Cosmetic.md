@@ -1,4 +1,3 @@
-![](https://github.com/kukkikkpl/SOA2019_Group10/blob/master/Flow/AddSub/Flow_add.jpg)
 
 ![](https://github.com/kukkikkpl/SOA2019_Group10/blob/master/Flow/AddSub/FLOW-Add%20cosmetic.png)
 
