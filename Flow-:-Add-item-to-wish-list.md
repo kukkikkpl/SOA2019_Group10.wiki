@@ -21,7 +21,7 @@
 
 
 ***
-* Action add button
+* Action click add button
 
 | Event         | Endpoint      | Service  |
 | ------------- |-------------| -------------|
@@ -29,7 +29,7 @@
 
 
 ***
-* Action delete button
+* Action click add button
 
 | Event         | Endpoint      | Service  |
 | ------------- |:-------------| -------------|
