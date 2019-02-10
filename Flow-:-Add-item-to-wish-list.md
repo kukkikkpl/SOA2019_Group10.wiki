@@ -1,5 +1,44 @@
 #  แผนภาพการทำงานในการเพิ่มรายการ Wish list 
-![](https://github.com/kukkikkpl/SOA2019_Group10/blob/master/Flow/Wishlist/addWishFlow.jpg)
+![](https://github.com/kukkikkpl/SOA2019_Group10/blob/master/Flow/Wishlist/FLOW-Add%20item%20to%20wishlist.png)
+
+**Detailed Actions**
+
+***
+* Action go to app
+
+| Event         | Endpoint      | Service  |
+| ------------- |-------------| -------------|
+| get all cosmetics      | GET/cosmetics | cosmetic |
+| get user information      | GET/user | user |
+| get category      | GET/category | category |
+
+***
+* Action click Wishlist
+
+| Event         | Endpoint      | Service  |
+| ------------- |-------------| -------------|
+| get user wishlist      | GET/user/wishlist | wishlist |
+
+
+***
+* Action add button
+
+| Event         | Endpoint      | Service  |
+| ------------- |-------------| -------------|
+|show form |- |- |
+
+
+***
+* Action delete button
+
+| Event         | Endpoint      | Service  |
+| ------------- |:-------------| -------------|
+| save user wishlist      | POST/user/wishlist | wishlist |
+
+
+***
+
+
 
 ## ขั้นตอนการทำงาน
 1. กดที่รายการ Wish list
