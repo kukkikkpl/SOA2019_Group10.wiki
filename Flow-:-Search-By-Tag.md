@@ -1,5 +1,23 @@
 ![](https://github.com/kukkikkpl/SOA2019_Group10/blob/master/Flow/Statements/FLOW-Search.png)
 
+**Detailed Actions**
+
+***
+* Action go to app
+
+| Event      | Endpoint        | Service  |
+| ------------- | ------------- |-----|
+| Get cosmetic    | GET/cosmetics | cosmetics  |
+| Get category | GET/category | category |
+
+***
+* Action click Statement
+
+| Event      | Endpoint        | Service  |
+| ------------- | ------------- |-----|
+| Get search result | GET/cosmetic/search | search |
+
+
 
 
 
