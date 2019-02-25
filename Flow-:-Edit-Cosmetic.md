@@ -5,8 +5,8 @@
 ***
 * Action go to app
 
-| Event         | Endpoint      | Service  |
-| ------------- |-------------| -------------|
+| Event         | Endpoint      | Service  |  Response (Success) | Response (Fail) |
+| ------------- |-------------| -------------|-----|-----|
 | get all cosmetics      | GET /cosmetics | cosmetic |
 | get user information      | GET /user | user |
 | get category      | GET /category | category |
@@ -14,8 +14,8 @@
 ***
 * Action click "inventory"
 
-| Event         | Endpoint      | Service  |
-| ------------- |-------------| -------------|
+| Event         | Endpoint      | Service  |  Response (Success) | Response (Fail) |
+| ------------- |-------------| -------------|-----|-----|
 | get user cosmetic      | GET /user/cosmetic | user |
 | get category      | GET /category | category |
 
@@ -23,16 +23,16 @@
 ***
 * Action click cosmetic image
 
-| Event         | Endpoint      | Service  |
-| ------------- |-------------| -------------|
+| Event         | Endpoint      | Service  |  Response (Success) | Response (Fail) |
+| ------------- |-------------| -------------|-----|-----|
 |show cosmetic information |GET /user/cosmetic |user |
 
 
 ***
 * Action click "edit" button
 
-| Event         | Endpoint      | Service  |
-| ------------- |-------------| -------------|
+| Event         | Endpoint      | Service  |  Response (Success) | Response (Fail) |
+| ------------- |-------------| -------------|-----|-----|
 | update selected cosmetic      | PUT /user/cosmetic | user |
 
 
