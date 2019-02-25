@@ -9,9 +9,9 @@
 
 | Event         | Endpoint      | Service  |  Response (Success) | Response (Fail) |
 | ------------- |-------------|-----|-----|-----|
-| get all cosmetics      | GET /cosmetics | cosmetic | รายการเครื่องสำอางทั้งหมด | - |
-| get user information      | GET /user/:id | user | ข้อมูลผู้ใช้งาน  | - |
-| get category      | GET /category | category | ประเภทเครื่องสำอางทั้งหมด | - |
+| get all cosmetics      | GET /cosmetics | cosmetic | รายการเครื่องสำอางทั้งหมด | ไม่พบข้อมูล |
+| get user information      | GET /user/:id | user | ข้อมูลผู้ใช้งาน  | โปรดลองใหม่อีกครั้ง |
+| get category      | GET /category | category | ประเภทเครื่องสำอางทั้งหมด | ไม่พบข้อมูล |
 
 ***
 * Action click inventory
@@ -21,7 +21,7 @@
 | Event         | Endpoint      | Service  |  Response (Success) | Response (Fail) |
 | ------------- |-------------|-----|-----|-----|
 | get user cosmetics      | GET /user/:id/cosmetic | cosmetic | รายการเครื่องสำอางของผู้ใช้ | แสดงข้อความว่าไม่พบรายการเครื่องสำอาง |
-| get category      | GET /category | category | ประเภทเครื่องสำอางทั้งหมด | - |
+| get category      | GET /category | category | ประเภทเครื่องสำอางทั้งหมด | ไม่พบข้อมูล |
 
 
 ***
