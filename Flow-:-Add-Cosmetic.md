@@ -4,6 +4,8 @@
 
 ***
 * Action go to app
+  * Input ： อีเมลและรหัสผ่านของผู้ใช้งาน
+  * Output ： รายการเครื่องสำอางทั้งหมด, ประเภทของเครื่องสำอางทั้งหมด
 
 | Event         | Endpoint      | Service  |  Response (Success) | Response (Fail) |
 | ------------- |-------------|-----|-----|-----|
@@ -13,6 +15,8 @@
 
 ***
 * Action click inventory
+  * Input ： ข้อมูลผู้ใช้งาน
+  * Output ：รายการเครื่องสำอางของผู้ใช้, ประเภทของเครื่องสำอางทั้งหมด
 
 | Event         | Endpoint      | Service  |  Response (Success) | Response (Fail) |
 | ------------- |-------------|-----|-----|-----|
@@ -22,6 +26,8 @@
 
 ***
 * Action click add cosmetic
+  * Input ： -
+  * Output ：แบบฟอร์มเครื่องสำอาง
 
 | Event         | Endpoint      | Service  |  Response (Success) | Response (Fail) |
 | ------------- |-------------|-----|-----|-----|
@@ -30,6 +36,8 @@
 
 ***
 * Action click add
+  * Input ： ข้อมูลเครื่องสำอางที่ผู้ใช้กรอก ได้แก่ ชื่อเครื่องสำอาง รูปภาพ ประเภทเครื่องสำอาง วันที่ซื้อ ราคาที่ซื้อ วันเปิดใช้ วันหมดอายุ
+  * Output ：รายการเครื่องสำอางของผู้ใช้ที่มีการเพิ่มข้อมูลแล้ว
 
 | Event         | Endpoint      | Service  |  Response (Success) | Response (Fail) |
 | ------------- |-------------|-----|-----|-----|
