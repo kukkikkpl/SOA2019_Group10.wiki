@@ -9,8 +9,8 @@
 
 | Event         | Endpoint      | Service  |response (success) |response (fail) |
 | ------------- |-------------| -------------|-----|-----|
-| get all cosmetics      | GET /cosmetics | cosmetic |รายการเครื่องสำอางทั้งหมด|-|
-| get category      | GET /category | category |ประเภทเครื่องสำอางทั้งหมด|-|
+| get all cosmetics      | GET /cosmetics | cosmetic |รายการเครื่องสำอางทั้งหมด|	ไม่พบข้อมูล|
+| get category      | GET /category | category |ประเภทเครื่องสำอางทั้งหมด|	ไม่พบข้อมูล|
 
 ***
 * Action click "register"
@@ -27,7 +27,7 @@
 
 | Event         | Endpoint      | Service  |response (success) |response (fail) |
 | ------------- |-------------| -------------|-----|-----|
-|save user |POST /user/：id |user |ข้อมูลผู้ใช้งาน|-|
+|save user |POST /user/：id |user |ข้อมูลผู้ใช้งาน|โปรดลองใหม่อีกครั้ง|
 | show form      | - | - |-|-|
 
 
