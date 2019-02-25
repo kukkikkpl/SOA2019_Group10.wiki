@@ -6,8 +6,8 @@
 ***
 * Action go to app
 
-| Event         | Endpoint      | Service  |
-| ------------- |-------------| -------------|
+| Event         | Endpoint      | Service  |  Response (Success) | Response (Fail) |
+| ------------- |-------------| -------------|-----|-----|
 | get all cosmetics      | GET/cosmetics | cosmetic |
 | get user information      | GET/user | user |
 | get category      | GET/category | category |
@@ -15,24 +15,24 @@
 ***
 * Action click Wishlist
 
-| Event         | Endpoint      | Service  |
-| ------------- |-------------| -------------|
+| Event         | Endpoint      | Service  |  Response (Success) | Response (Fail) |
+| ------------- |-------------| -------------|-----|-----|
 | get user wishlist      | GET/user/wishlist | wishlist |
 
 
 ***
 * Action click cosmetic image
 
-| Event         | Endpoint      | Service  |
-| ------------- |-------------| -------------|
+| Event         | Endpoint      | Service  |  Response (Success) | Response (Fail) |
+| ------------- |-------------| -------------|-----|-----|
 |show cosmetic information |GET/user/wishlist/cosmetic |cosmetic |
 
 
 ***
 * Action click delete button
 
-| Event         | Endpoint      | Service  |
-| ------------- |:-------------| -------------|
+| Event         | Endpoint      | Service  |  Response (Success) | Response (Fail) |
+| ------------- |:-------------| -------------|-----|-----|
 | delete selected cosmetic      | DELETE/user/wishlist/cosmetic | cosmetic |
 
 
