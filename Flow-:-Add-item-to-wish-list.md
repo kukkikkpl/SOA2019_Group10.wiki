@@ -8,16 +8,16 @@
 
 | Event         | Endpoint      | Service  |  Response (Success) | Response (Fail) |
 | ------------- |-------------| -------------|-----|-----|
-| get all cosmetics      | GET/cosmetics | cosmetic |
-| get user information      | GET/user | user |
-| get category      | GET/category | category |
+| get all cosmetics      | GET/cosmetics | cosmetic |แสดงเครื่องสำอางทั้งหมด | แสดงข้อความโปรดลองอีกครั้ง |
+| get user information      | GET/user | user |แสดงข้อมูลผู้ใช้ | แสดงข้อความโปรดลองอีกครั้ง |
+| get category      | GET/category | category |แสดง category | แสดงข้อความโปรดลองอีกครั้ง |
 
 ***
 * Action click Wishlist
 
 | Event         | Endpoint      | Service  |  Response (Success) | Response (Fail) |
 | ------------- |-------------| -------------|-----|-----|
-| get user wishlist      | GET/user/wishlist | wishlist |
+| get user wishlist      | GET/user/wishlist | wishlist |แสดงรายการ wishlist ของผู้ใช้ | แสดงข้อความโปรดลองอีกครั้ง |
 
 
 ***
@@ -25,7 +25,7 @@
 
 | Event         | Endpoint      | Service  |  Response (Success) | Response (Fail) |
 | ------------- |-------------| -------------|-----|-----|
-|show form |- |- |
+|show form |- |- |- | - |
 
 
 ***
@@ -33,7 +33,7 @@
 
 | Event         | Endpoint      | Service  |  Response (Success) | Response (Fail) |
 | ------------- |:-------------| -------------|-----|-----|
-| save user wishlist      | POST/user/wishlist | wishlist |
+| save user wishlist      | POST/user/wishlist | wishlist |แสดงรายการ wishlist ของผู้ใช้ | แสดงข้อความโปรดลองอีกครั้ง |
 
 
 ***
