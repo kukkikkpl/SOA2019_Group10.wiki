@@ -41,7 +41,7 @@
 
 | Event         | Endpoint      | Service  |  Response (Success) | Response (Fail) |
 | ------------- |-------------|-----|-----|-----|
-| save user cosmetic      | POST /user/:id/cosmetic/information | cosmetic | รายการเครื่องสำอางของผู้ใช้ที่เพิ่มรายการแล้ว | แสดงข้อความว่าไม่สำเร็จ |
+| save user cosmetic      | POST /user/:id/cosmetic/information | cosmetic | รายการเครื่องสำอางของผู้ใช้ที่ได้เพิ่มแล้ว | แสดงข้อความว่าไม่สำเร็จ |
 
 
 ***
