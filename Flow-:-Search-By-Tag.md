@@ -9,8 +9,8 @@
 
 | Event      | Endpoint        | Service  |Response (Success)|Response (Fail)|
 | ------------- | ------------- |-----|-----|-----|
-| Get cosmetic    | GET/cosmetics | cosmetics  |รายการเครื่องสำอางทั้งหมด|-|
-| Get category | GET/category | category |ประเภทเครื่องสำอางทั้งหมด|-|
+| Get cosmetic    | GET/cosmetics | cosmetics  |รายการเครื่องสำอางทั้งหมด|	ไม่พบข้อมูล|
+| Get category | GET/category | category |ประเภทเครื่องสำอางทั้งหมด|ไม่พบข้อมูล|
 
 ***
 * Action click Statement
