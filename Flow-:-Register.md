@@ -4,35 +4,39 @@
 
 ***
 * Action go to app
+  * Input ： -
+  * Output ： รายการเครื่องสำอางทั้งหมด, ประเภทของเครื่องสำอางทั้งหมด
 
-| Event         | Endpoint      | Service  |
-| ------------- |-------------| -------------|
-| get all cosmetics      | GET /cosmetics | cosmetic |
-| get category      | GET /category | category |
+| Event         | Endpoint      | Service  |response (success) |response (fail) |
+| ------------- |-------------| -------------|-----|-----|
+| get all cosmetics      | GET /cosmetics | cosmetic |รายการเครื่องสำอางทั้งหมด|-|
+| get category      | GET /category | category |ประเภทเครื่องสำอางทั้งหมด|-|
 
 ***
 * Action click "register"
+  * Input ： -
+  * Output ： รายการเครื่องสำอางทั้งหมด, ประเภทของเครื่องสำอางทั้งหมด
 
-| Event         | Endpoint      | Service  |
-| ------------- |-------------| -------------|
-| show form      | - | - |
+| Event         | Endpoint      | Service  |response (success) |response (fail) |
+| ------------- |-------------| -------------|-----|-----|
+| show form      | - | - |- | - |
 
 
 ***
 * Action click "register" button
 
-| Event         | Endpoint      | Service  |
-| ------------- |-------------| -------------|
-|save user |POST /user |user |
-| show form      | - | - |
+| Event         | Endpoint      | Service  |response (success) |response (fail) |
+| ------------- |-------------| -------------|-----|-----|
+|save user |POST /user/：id |user |ข้อมูลผู้ใช้งาน|-|
+| show form      | - | - |-|-|
 
 
 ***
 * Action click "login" button
 
-| Event         | Endpoint      | Service  |
-| ------------- |-------------| -------------|
-| get user information      | GET /user | user |
+| Event         | Endpoint      | Service  |response (success) |response (fail) |
+| ------------- |-------------| -------------|-----|-----|
+| get user information      | GET /user/:id | user |ข้อมูลผู้ใช้งาน|แสดงข้อความว่าไม่พบผู้ใช้งานนี้ในระบบ|
 
 1. กดที่ปุ่ม Register
 ![Register01](https://github.com/kukkikkpl/SOA2019_Group10/blob/master/Flow/Risgister/01.PNG)
