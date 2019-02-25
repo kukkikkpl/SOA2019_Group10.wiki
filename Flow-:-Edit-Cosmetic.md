@@ -10,9 +10,9 @@
 
 | Event         | Endpoint      | Service  |  Response (Success) | Response (Fail) |
 | ------------- |-------------| -------------|-----|-----|
-| get all cosmetics      | GET /cosmetics | cosmetic | - | - |
-| get user information      | GET /user | user | - | - |
-| get category      | GET /category | category | ประเภทเครื่องสำอางทั้งหมด | - |
+| get all cosmetics      | GET /cosmetics | cosmetic | รายการเครื่องสำอางทั้งหมด | ไม่พบข้อมูล |
+| get user information      | GET /user | user | ข้อมูลผู้ใช้งาน | โปรดลองใหม่อีกครั้ง |
+| get category      | GET /category | category | ประเภทเครื่องสำอางทั้งหมด | ไม่พบข้อมูล |
 
 ***
 * Action click "inventory"
@@ -22,8 +22,8 @@
 
 | Event         | Endpoint      | Service  |  Response (Success) | Response (Fail) |
 | ------------- |-------------| -------------|-----|-----|
-| get user cosmetic      | GET /user/cosmetic | user |
-| get category      | GET /category | category |
+| get user cosmetic      | GET /user/cosmetic | user | รายการเครื่องสำอางของผู้ใช้ | แสดงข้อความว่าไม่พบรายการเครื่องสำอาง |
+| get category      | GET /category | category | ประเภทเครื่องสำอางทั้งหมด | ไม่พบข้อมูล |
 
 
 ***
@@ -34,7 +34,7 @@
 
 | Event         | Endpoint      | Service  |  Response (Success) | Response (Fail) |
 | ------------- |-------------| -------------|-----|-----|
-|show cosmetic information |GET /user/cosmetic |user |
+|show cosmetic information |GET /user/cosmetic |user | แบบฟอร์มและข้อมูลเครื่องสำอางที่ผู้ใช้เลือก | แสดงข้อความไม่พบข้อมูลแสดงข้อมูลเครื่องสำอางที่ผู้ใช้เลือก |
 
 
 ***
@@ -45,7 +45,7 @@
 
 | Event         | Endpoint      | Service  |  Response (Success) | Response (Fail) |
 | ------------- |-------------| -------------|-----|-----|
-| update selected cosmetic      | PUT /user/cosmetic | user |
+| update selected cosmetic      | PUT /user/cosmetic | user | รายการเครื่องสำอางของผู้ใช้ | แสดงข้อความว่าไม่พบรายการเครื่องสำอาง |
 
 
 ***
