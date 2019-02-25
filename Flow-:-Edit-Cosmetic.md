@@ -10,9 +10,9 @@
 
 | Event         | Endpoint      | Service  |  Response (Success) | Response (Fail) |
 | ------------- |-------------| -------------|-----|-----|
-| get all cosmetics      | GET /cosmetics | cosmetic |
-| get user information      | GET /user | user |
-| get category      | GET /category | category |
+| get all cosmetics      | GET /cosmetics | cosmetic | - | - |
+| get user information      | GET /user | user | - | - |
+| get category      | GET /category | category | ประเภทเครื่องสำอางทั้งหมด | - |
 
 ***
 * Action click "inventory"
