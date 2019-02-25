@@ -5,6 +5,9 @@
 
 ***
 * Action go to app
+  * Input ： อีเมลและรหัสผ่านของผู้ใช้งาน
+  * Output ： รายการเครื่องสำอางทั้งหมด, ประเภทของเครื่องสำอางทั้งหมด
+
 
 | Event         | Endpoint      | Service  |  Response (Success) | Response (Fail) |
 | ------------- |-------------| -------------|-----|-----|
@@ -14,6 +17,9 @@
 
 ***
 * Action click Wishlist
+  * Input ： ข้อมูลผู้ใช้งาน
+  * Output ：รายการเครื่องสำอางที่ผู้ใช้ต้องการซื้อ, ประเภทของเครื่องสำอางทั้งหมด
+
 
 | Event         | Endpoint      | Service  |  Response (Success) | Response (Fail) |
 | ------------- |-------------| -------------|-----|-----|
@@ -22,6 +28,9 @@
 
 ***
 * Action click add button
+  * Input ： -
+  * Output ：แบบฟอร์มและข้อมูลเครื่องสำอางที่ผู้ใช้เลือก
+
 
 | Event         | Endpoint      | Service  |  Response (Success) | Response (Fail) |
 | ------------- |-------------| -------------|-----|-----|
@@ -30,6 +39,9 @@
 
 ***
 * Action click add button
+  * Input ： ข้อมูลเครื่องสำอางที่ผู้ใช้เลือก
+  * Output ：รายการเครื่องสำอางที่ผู้ใช้ต้องการซื้อที่มีการเพิ่มรายการที่ต้องการแล้ว
+
 
 | Event         | Endpoint      | Service  |  Response (Success) | Response (Fail) |
 | ------------- |:-------------| -------------|-----|-----|
