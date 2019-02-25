@@ -8,16 +8,16 @@
 
 | Event         | Endpoint      | Service  |  Response (Success) | Response (Fail) |
 | ------------- |-------------| -------------|-----|-----|
-| get all cosmetics      | GET/cosmetics | cosmetic |
-| get user information      | GET/user | user |
-| get category      | GET/category | category |
+| get all cosmetics      | GET/cosmetics | cosmetic | รายการเครื่องสำอางทั้งหมด | ไม่พบข้อมูล |
+| get user information      | GET/user | user | ข้อมูลผู้ใช้งาน  | โปรดลองใหม่อีกครั้ง |
+| get category      | GET/category | category | ประเภทเครื่องสำอางทั้งหมด | ไม่พบข้อมูล |
 
 ***
 * Action click Wishlist
 
 | Event         | Endpoint      | Service  |  Response (Success) | Response (Fail) |
 | ------------- |-------------| -------------|-----|-----|
-| get user wishlist      | GET/user/wishlist | wishlist |
+| get user wishlist      | GET/user/wishlist | wishlist | แสดงรายการเครื่องสำอาง wishlist | ไม่พบเครื่องสำรอง |
 
 
 ***
@@ -25,7 +25,7 @@
 
 | Event         | Endpoint      | Service  |  Response (Success) | Response (Fail) |
 | ------------- |-------------| -------------|-----|-----|
-|show cosmetic information |GET/user/wishlist/cosmetic |cosmetic |
+|show cosmetic information |GET/user/wishlist/cosmetic |cosmetic | แสดงข้อมูลของเครื่องสำอาง | โปรดลองใหม่อีกครั้ง |
 
 
 ***
@@ -33,7 +33,7 @@
 
 | Event         | Endpoint      | Service  |  Response (Success) | Response (Fail) |
 | ------------- |:-------------| -------------|-----|-----|
-| delete selected cosmetic      | DELETE/user/wishlist/cosmetic | cosmetic |
+| delete selected cosmetic      | DELETE/user/wishlist/cosmetic | cosmetic | ลบเรียบร้อยแล้ว | โปรดลองใหม่อีกครั้ง | 
 
 
 ***
