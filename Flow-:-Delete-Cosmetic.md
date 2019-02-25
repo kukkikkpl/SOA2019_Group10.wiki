@@ -5,35 +5,35 @@
 ***
 * Action go to app
 
-| Event         | Endpoint      | Service  |
-| ------------- |-------------| -------------|
-| get all cosmetics      | GET/cosmetics | cosmetic |
-| get user information      | GET/user | user |
-| get category      | GET/category | category |
+| Event         | Endpoint      | Service  |  Response (Success) | Response (Fail) |
+| ------------- |-------------| -------------|-----|-----|
+| get all cosmetics      | GET/cosmetics | cosmetic | รายการเครื่องสำอางทั้งหมด | ไม่พบข้อมูล |
+| get user information      | GET/user | user | ข้อมูลผู้ใช้งาน  | โปรดลองใหม่อีกครั้ง |
+| get category      | GET/category | category | ประเภทเครื่องสำอางทั้งหมด | ไม่พบข้อมูล |
 
 ***
 * Action click inventory
 
-| Event         | Endpoint      | Service  |
-| ------------- |-------------| -------------|
-| get user cosmetics      | GET/user/cosmetic | cosmetic |
-| get category      | GET/category | category |
+| Event         | Endpoint      | Service  |  Response (Success) | Response (Fail) |
+| ------------- |-------------| -------------|-----|-----|
+| get user cosmetics      | GET/user/cosmetic | cosmetic | รายการเครื่องสำอางของผู้ใช้ | แสดงข้อความว่าไม่พบรายการเครื่องสำอาง |
+| get category      | GET/category | category | ประเภทเครื่องสำอางทั้งหมด | ไม่พบข้อมูล |
 
 
 ***
 * Action click cosmetic image
 
-| Event         | Endpoint      | Service  |
-| ------------- |-------------| -------------|
-|show cosmetic information |GET/user/cosmetic |cosmetic |
+| Event         | Endpoint      | Service  |  Response (Success) | Response (Fail) |
+| ------------- |-------------| -------------|-----|-----|
+|show cosmetic information |GET/user/cosmetic |cosmetic | แสดงข้อมูลของเครื่องสำอาง | โปรดลองใหม่อีกครั้ง |
 
 
 ***
 * Action delete button
 
-| Event         | Endpoint      | Service  |
-| ------------- |:-------------| -------------|
-| delete selected cosmetic      | DELETE/user/cosmetic | cosmetic |
+| Event         | Endpoint      | Service  |  Response (Success) | Response (Fail) |
+| ------------- |:-------------| -------------|-----|-----|
+| delete selected cosmetic      | DELETE/user/cosmetic | cosmetic | ลบเรียบร้อยแล้ว | โปรดลองใหม่อีกครั้ง | 
 
 
 ***
