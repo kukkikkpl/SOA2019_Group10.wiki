@@ -19,3 +19,4 @@
   - [Flow 7 : Search by tag](https://github.com/kukkikkpl/SOA2019_Group10/wiki/Flow-:-Search-By-Tag)
   - [Flow 8 : View Statement](https://github.com/kukkikkpl/SOA2019_Group10/wiki/Flow-:-View-Statement)
 - [Services](https://github.com/kukkikkpl/SOA2019_Group10/wiki/Services)
+  - [Endpoint Service](https://github.com/kukkikkpl/SOA2019_Group10/wiki/Endpoint-Service)
