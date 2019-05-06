@@ -2,19 +2,20 @@
 
 | Service | Endpoint | Status |
 | ------- | -------- | ------ |
-| User | GET/user |-|
-| | GET/user/:id |-|
-| | POST/user/:id |-|
-| | GET/user/:id/cosmetic |-|
-| | POST/user/:id/cosmetic/information |-|
-| | GET/user/cosmetic |-|
-| |DELETE/user/cosmetic |-|
-| |PUT/user/cosmetic |-|
-| Wishlist |GET/user/wishlist |-|
-| |GET/user/wishlist/cosmetic |-|
-| |DELETE/user/wishlist/cosmetic |-|
-| |POST/user/wishlist |-|
-| Statement | GET/user/:id/statement |-|
+| User | POST/user/signup |-|
+| | POST/user/signin |-|
+| | GET/user/infomation |-|
+| | GET/user/signout |-|
+| Wishlist |GET/wishlist/all |-|
+| |POST/wishlist/add |-|
+| |DELETE/wishlist |-|
+| Statement | GET/statement |-|
+| |POST/statement|-|
+| |DELETE/statement|-|
 | Cosmetic |GET/cosmetics | - |
-| |GET/cosmetic/search|-|
-| Category |GET/category|-|
+| |POST/cosmetics|-|
+| |DELETE/cosmetics/{id}|-|
+| |GET/cosmetics/{id}|-|
+| Inventory |GET/inventory/all|-|
+| |DELETE/inventory|-|
+| |POST/inventory|-|
